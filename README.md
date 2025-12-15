@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🛍️ e-Commerce with node.js and MVC pattern
 
 _node.js, express, JavaScript, ES6, MySQL, MVC pattern, Backend_
@@ -33,3 +34,7 @@ The repository contains the files and folders detailed below:
 ## ✒️ Author
 
 - **Jorge García Torralba** &#8594; [jorge-garcia](https://code.assemblerschool.com/jorge-garcia/)
+=======
+# Ecommerce-Fullstack-React-Nodejs.Tailwind-Express-MySql-
+A simple fullstack web application using React Tailwind Nodejs Express and MySql
+>>>>>>> 125dacdd76b1c958a1263b157d606061082c5d94
